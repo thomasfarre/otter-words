@@ -1,20 +1,20 @@
 {
     "words": {
-        "artillerie": {
+        "conciliation": {
             "catGram": "nom féminin",
-            "def": "Ensemble des matériels de guerre (canons, obusiers, mortiers, etc.), de leurs munitions et des engins qui servent à leur déplacement."
+            "def": "Action de concilier"
         },
-        "appréhension": {
-            "catGram": "nom féminin",
-            "def": "Opération intellectuelle par laquelle l'esprit saisit un objet de pensée."
+        "dégueu": {
+            "catGram": "adjectif",
+            "def": "Dégoûtant, répugnant (physiquement ou moralement)."
         },
-        "bijouterie": {
-            "catGram": "nom féminin",
-            "def": "Fabrication, commerce des bijoux."
+        "sénateur": {
+            "catGram": "nom",
+            "def": "Membre d'un Sénat."
         },
-        "acétone": {
-            "catGram": "nom féminin",
-            "def": "Corps organique, premier terme de la série des cétones, incolore et volatile, utilisé comme solvant"
+        "laiton": {
+            "catGram": "nom masculin",
+            "def": "Alliage de cuivre et de zinc en proportions variables, très ductile et malléable."
         }
     }
 }
