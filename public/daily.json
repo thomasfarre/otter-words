@@ -1,20 +1,20 @@
 {
     "words": {
-        "conciliation": {
+        "malfaçon": {
             "catGram": "nom féminin",
-            "def": "Action de concilier"
+            "def": "Défaut dans l'exécution d'un ouvrage, d'un travail."
         },
-        "dégueu": {
+        "changeant": {
             "catGram": "adjectif",
-            "def": "Dégoûtant, répugnant (physiquement ou moralement)."
+            "def": "Qui manque de stabilité."
         },
-        "sénateur": {
-            "catGram": "nom",
-            "def": "Membre d'un Sénat."
+        "lecture": {
+            "catGram": "nom féminin",
+            "def": "Action de lire, de déchiffrer visuellement des signes graphiques qui traduisent le langage oral."
         },
-        "laiton": {
-            "catGram": "nom masculin",
-            "def": "Alliage de cuivre et de zinc en proportions variables, très ductile et malléable."
+        "félicité": {
+            "catGram": "nom féminin",
+            "def": "Bonheur tranquille et simple, grand bien-être."
         }
     }
 }
