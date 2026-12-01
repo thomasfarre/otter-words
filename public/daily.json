@@ -1,20 +1,20 @@
 {
     "words": {
-        "malfaçon": {
-            "catGram": "nom féminin",
-            "def": "Défaut dans l'exécution d'un ouvrage, d'un travail."
+        "navigateur": {
+            "catGram": "nom",
+            "def": "Personne qui navigue, qui accomplit des voyages au long cours."
         },
-        "changeant": {
+        "adultère": {
             "catGram": "adjectif",
-            "def": "Qui manque de stabilité."
+            "def": "Qui a volontairement des relations sexuelles avec une personne qui n'est pas son conjoint."
         },
-        "lecture": {
-            "catGram": "nom féminin",
-            "def": "Action de lire, de déchiffrer visuellement des signes graphiques qui traduisent le langage oral."
+        "sécher": {
+            "catGram": "verbe",
+            "def": "Rendre sec."
         },
-        "félicité": {
+        "hure": {
             "catGram": "nom féminin",
-            "def": "Bonheur tranquille et simple, grand bien-être."
+            "def": "Tête du sanglier, du porc"
         }
     }
 }
