@@ -1,20 +1,20 @@
 {
     "words": {
-        "navigateur": {
-            "catGram": "nom",
-            "def": "Personne qui navigue, qui accomplit des voyages au long cours."
-        },
-        "adultère": {
-            "catGram": "adjectif",
-            "def": "Qui a volontairement des relations sexuelles avec une personne qui n'est pas son conjoint."
-        },
-        "sécher": {
-            "catGram": "verbe",
-            "def": "Rendre sec."
-        },
-        "hure": {
+        "croyance": {
             "catGram": "nom féminin",
-            "def": "Tête du sanglier, du porc"
+            "def": "Certitude par laquelle l'esprit admet la vérité ou la réalité de qqch."
+        },
+        "secondaire": {
+            "catGram": "adjectif",
+            "def": "Qui ne vient qu'au second rang, qui est d'une importance, d'une valeur, d'une qualité moindre"
+        },
+        "solidement": {
+            "catGram": "adverbe",
+            "def": "D'une manière solide."
+        },
+        "constante": {
+            "catGram": "adjectif",
+            "def": "Qui demeure ferme, inébranlable au milieu des épreuves."
         }
     }
 }
