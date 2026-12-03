@@ -1,20 +1,20 @@
 {
     "words": {
-        "croyance": {
+        "falaise": {
             "catGram": "nom féminin",
-            "def": "Certitude par laquelle l'esprit admet la vérité ou la réalité de qqch."
+            "def": "Paroi rocheuse verticale ou à très forte pente marquant le contact entre la mer et la terre, généralement façonnée par l'action érosive des vagues"
         },
-        "secondaire": {
-            "catGram": "adjectif",
-            "def": "Qui ne vient qu'au second rang, qui est d'une importance, d'une valeur, d'une qualité moindre"
+        "pinailler": {
+            "catGram": "verbe",
+            "def": "Avoir le souci exagéré des détails"
         },
-        "solidement": {
-            "catGram": "adverbe",
-            "def": "D'une manière solide."
+        "savate": {
+            "catGram": "nom féminin",
+            "def": "Vieille chaussure, pantoufle usée qui n'est plus ajustée au pied."
         },
-        "constante": {
-            "catGram": "adjectif",
-            "def": "Qui demeure ferme, inébranlable au milieu des épreuves."
+        "inhiber": {
+            "catGram": "verbe",
+            "def": "Empêcher ou ralentir un processus physiologique, l'activité d’un organe, d’une cellule, etc."
         }
     }
 }
