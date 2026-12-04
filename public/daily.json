@@ -1,20 +1,20 @@
 {
     "words": {
-        "falaise": {
+        "pruneau": {
+            "catGram": "nom masculin",
+            "def": "Prune séchée, de couleur noirâtre."
+        },
+        "lactique": {
+            "catGram": "adjectif",
+            "def": "acide organique résultant de la fermentation de certains sucres (lactose, glucose, saccharose) sous l'action de diverses bactéries, et qui apparaît également dans les muscles comme terme ultime de la décomposition du glycogène."
+        },
+        "loyal": {
+            "catGram": "adjectif",
+            "def": "Qui est fidèle à ses engagements"
+        },
+        "représentativité": {
             "catGram": "nom féminin",
-            "def": "Paroi rocheuse verticale ou à très forte pente marquant le contact entre la mer et la terre, généralement façonnée par l'action érosive des vagues"
-        },
-        "pinailler": {
-            "catGram": "verbe",
-            "def": "Avoir le souci exagéré des détails"
-        },
-        "savate": {
-            "catGram": "nom féminin",
-            "def": "Vieille chaussure, pantoufle usée qui n'est plus ajustée au pied."
-        },
-        "inhiber": {
-            "catGram": "verbe",
-            "def": "Empêcher ou ralentir un processus physiologique, l'activité d’un organe, d’une cellule, etc."
+            "def": "Caractère, qualité d’une personne ou d’une chose représentative."
         }
     }
 }
