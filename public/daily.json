@@ -1,20 +1,20 @@
 {
     "words": {
-        "pruneau": {
-            "catGram": "nom masculin",
-            "def": "Prune séchée, de couleur noirâtre."
-        },
-        "lactique": {
+        "prématuré": {
             "catGram": "adjectif",
-            "def": "acide organique résultant de la fermentation de certains sucres (lactose, glucose, saccharose) sous l'action de diverses bactéries, et qui apparaît également dans les muscles comme terme ultime de la décomposition du glycogène."
+            "def": "Qu'il n'est pas encore temps d'entreprendre, qu'il convient de différer"
         },
-        "loyal": {
-            "catGram": "adjectif",
-            "def": "Qui est fidèle à ses engagements"
-        },
-        "représentativité": {
+        "commisération": {
             "catGram": "nom féminin",
-            "def": "Caractère, qualité d’une personne ou d’une chose représentative."
+            "def": "Sympathie et préoccupation face aux souffrances de qqn."
+        },
+        "intrépide": {
+            "catGram": "adjectif",
+            "def": "Qui affronte le danger sans crainte"
+        },
+        "propreté": {
+            "catGram": "nom féminin",
+            "def": "Caractère de ce qui est net, propre, rangé, sans trace de saleté"
         }
     }
 }
