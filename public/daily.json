@@ -1,20 +1,20 @@
 {
     "words": {
-        "wigwam": {
+        "bourré": {
+            "catGram": "verbe",
+            "def": "Remplir de bourre."
+        },
+        "pénétrer": {
+            "catGram": "verbe",
+            "def": "Entrer profondément dans."
+        },
+        "jaunissement": {
             "catGram": "nom masculin",
-            "def": "Habitation traditionnelle de plusieurs nations autochtones de l'Amérique du Nord, généralement en forme de dôme."
+            "def": "Action de rendre jaune"
         },
-        "cinq": {
-            "catGram": "déterminant numéral",
-            "def": "Sert à désigner une quantité d'éléments atteignant le nombre correspondant à quatre plus un."
-        },
-        "diagnostic": {
-            "catGram": "nom masculin",
-            "def": "Identification d'une maladie, d'un trouble physiologique ou d’un agent infectieux (bactérie, virus, parasites, etc.) d'après les données cliniques (symptômes, résultats d'examens, etc.) recueillies."
-        },
-        "trivialement": {
-            "catGram": "adverbe",
-            "def": "D'une manière triviale."
+        "anticipé": {
+            "catGram": "adjectif",
+            "def": "Qui est réalisé avant le moment normalement attendu."
         }
     }
 }
