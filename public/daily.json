@@ -1,20 +1,20 @@
 {
     "words": {
-        "bourré": {
-            "catGram": "verbe",
-            "def": "Remplir de bourre."
-        },
-        "pénétrer": {
-            "catGram": "verbe",
-            "def": "Entrer profondément dans."
-        },
-        "jaunissement": {
+        "barrage": {
             "catGram": "nom masculin",
-            "def": "Action de rendre jaune"
+            "def": "Action de barrer (une voie)"
         },
-        "anticipé": {
+        "place": {
+            "catGram": "nom féminin",
+            "def": "Portion d'espace déterminée."
+        },
+        "consécutif": {
             "catGram": "adjectif",
-            "def": "Qui est réalisé avant le moment normalement attendu."
+            "def": "Qui se suivent immédiatement, sans interruption."
+        },
+        "simplet": {
+            "catGram": "adjectif",
+            "def": "Qui est un peu simple d'esprit."
         }
     }
 }
