@@ -1,20 +1,20 @@
 {
     "words": {
-        "barrage": {
-            "catGram": "nom masculin",
-            "def": "Action de barrer (une voie)"
+        "inquiéter": {
+            "catGram": "verbe",
+            "def": "Remplir d'inquiétude, donner du souci"
         },
-        "place": {
+        "expiation": {
             "catGram": "nom féminin",
-            "def": "Portion d'espace déterminée."
+            "def": "Rite effectué pour apaiser la colère divine."
         },
-        "consécutif": {
+        "exquis": {
             "catGram": "adjectif",
-            "def": "Qui se suivent immédiatement, sans interruption."
+            "def": "Qui témoigne de raffinement, d'une délicatesse recherchée."
         },
-        "simplet": {
-            "catGram": "adjectif",
-            "def": "Qui est un peu simple d'esprit."
+        "oasis": {
+            "catGram": "nom féminin",
+            "def": "Dans un désert, zone de végétation isolée liée à la présence d'un point d'eau (source, nappe), où la culture est possible."
         }
     }
 }
