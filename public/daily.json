@@ -1,20 +1,20 @@
 {
     "words": {
-        "inquiéter": {
-            "catGram": "verbe",
-            "def": "Remplir d'inquiétude, donner du souci"
-        },
-        "expiation": {
-            "catGram": "nom féminin",
-            "def": "Rite effectué pour apaiser la colère divine."
-        },
-        "exquis": {
+        "qualifiant": {
             "catGram": "adjectif",
-            "def": "Qui témoigne de raffinement, d'une délicatesse recherchée."
+            "def": "Qui attribue une qualité à qqch."
         },
-        "oasis": {
+        "dèche": {
             "catGram": "nom féminin",
-            "def": "Dans un désert, zone de végétation isolée liée à la présence d'un point d'eau (source, nappe), où la culture est possible."
+            "def": "État de grande misère ou de grande gêne dû à un manque d'argent."
+        },
+        "ajourner": {
+            "catGram": "verbe",
+            "def": "Remettre à une date précise ou indéterminée."
+        },
+        "borner": {
+            "catGram": "verbe",
+            "def": "Limiter par des bornes."
         }
     }
 }
