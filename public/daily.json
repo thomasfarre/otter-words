@@ -1,20 +1,20 @@
 {
     "words": {
-        "qualifiant": {
-            "catGram": "adjectif",
-            "def": "Qui attribue une qualité à qqch."
+        "superbement": {
+            "catGram": "adverbe",
+            "def": "De manière superbe."
         },
-        "dèche": {
+        "précisément": {
+            "catGram": "adverbe",
+            "def": "Avec précision, de façon précise, expressément, exactement."
+        },
+        "approbation": {
             "catGram": "nom féminin",
-            "def": "État de grande misère ou de grande gêne dû à un manque d'argent."
+            "def": "Action d'approuver, de consentir"
         },
-        "ajourner": {
-            "catGram": "verbe",
-            "def": "Remettre à une date précise ou indéterminée."
-        },
-        "borner": {
-            "catGram": "verbe",
-            "def": "Limiter par des bornes."
+        "ascétique": {
+            "catGram": "adjectif",
+            "def": "Qui concerne l'ascétisme en tant que règle de vie."
         }
     }
 }
