@@ -1,20 +1,20 @@
 {
     "words": {
-        "superbement": {
+        "gravement": {
             "catGram": "adverbe",
-            "def": "De manière superbe."
+            "def": "Avec gravité (dans le ton, le maintien, les manières)."
         },
-        "précisément": {
-            "catGram": "adverbe",
-            "def": "Avec précision, de façon précise, expressément, exactement."
+        "instaurer": {
+            "catGram": "verbe",
+            "def": "Mettre en place pour la première fois."
         },
-        "approbation": {
+        "dégauchisseuse": {
             "catGram": "nom féminin",
-            "def": "Action d'approuver, de consentir"
+            "def": "Machine-outil servant à dégauchir des pièces de bois ou de métal."
         },
-        "ascétique": {
-            "catGram": "adjectif",
-            "def": "Qui concerne l'ascétisme en tant que règle de vie."
+        "bagatelle": {
+            "catGram": "nom féminin",
+            "def": "Objet de peu d'utilité, sans grande valeur."
         }
     }
 }
