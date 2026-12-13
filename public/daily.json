@@ -1,20 +1,20 @@
 {
     "words": {
-        "gravement": {
-            "catGram": "adverbe",
-            "def": "Avec gravité (dans le ton, le maintien, les manières)."
-        },
-        "instaurer": {
+        "exiler": {
             "catGram": "verbe",
-            "def": "Mettre en place pour la première fois."
+            "def": "Frapper qqn d'exil, le contraindre à quitter sa patrie et à vivre à l'étranger."
         },
-        "dégauchisseuse": {
-            "catGram": "nom féminin",
-            "def": "Machine-outil servant à dégauchir des pièces de bois ou de métal."
+        "baigner": {
+            "catGram": "verbe",
+            "def": "Tremper et maintenir dans de l'eau ou tout autre liquide (un corps, un objet) pour le laver, le rafraîchir, etc."
         },
-        "bagatelle": {
-            "catGram": "nom féminin",
-            "def": "Objet de peu d'utilité, sans grande valeur."
+        "prêter": {
+            "catGram": "verbe",
+            "def": "Mettre une chose à la disposition de qqn à condition qu'il la rende"
+        },
+        "haricot": {
+            "catGram": "nom masculin",
+            "def": "ragoût dans la préparation duquel entrent de la viande coupée en morceaux, des pommes de terre, des navets et très souvent des haricots."
         }
     }
 }
