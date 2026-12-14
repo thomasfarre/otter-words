@@ -1,20 +1,20 @@
 {
     "words": {
-        "exiler": {
-            "catGram": "verbe",
-            "def": "Frapper qqn d'exil, le contraindre à quitter sa patrie et à vivre à l'étranger."
-        },
-        "baigner": {
-            "catGram": "verbe",
-            "def": "Tremper et maintenir dans de l'eau ou tout autre liquide (un corps, un objet) pour le laver, le rafraîchir, etc."
-        },
-        "prêter": {
-            "catGram": "verbe",
-            "def": "Mettre une chose à la disposition de qqn à condition qu'il la rende"
-        },
-        "haricot": {
+        "désintérêt": {
             "catGram": "nom masculin",
-            "def": "ragoût dans la préparation duquel entrent de la viande coupée en morceaux, des pommes de terre, des navets et très souvent des haricots."
+            "def": "Absence ou perte d’intérêt pour qqch. ou qqn."
+        },
+        "lubrifier": {
+            "catGram": "verbe",
+            "def": "Rendre glissant (une partie de l'organisme) à l'aide d'une matière onctueuse, pour atténuer le frottement, faciliter le fonctionnement."
+        },
+        "foison": {
+            "catGram": "nom féminin",
+            "def": "Grande abondance."
+        },
+        "vain": {
+            "catGram": "adjectif",
+            "def": "Qui ne repose sur rien de sérieux, de solide"
         }
     }
 }
