@@ -1,20 +1,20 @@
 {
     "words": {
-        "désintérêt": {
-            "catGram": "nom masculin",
-            "def": "Absence ou perte d’intérêt pour qqch. ou qqn."
+        "physiquement": {
+            "catGram": "adverbe",
+            "def": "D'une manière, d'un point de vue physique."
         },
-        "lubrifier": {
-            "catGram": "verbe",
-            "def": "Rendre glissant (une partie de l'organisme) à l'aide d'une matière onctueuse, pour atténuer le frottement, faciliter le fonctionnement."
-        },
-        "foison": {
-            "catGram": "nom féminin",
-            "def": "Grande abondance."
-        },
-        "vain": {
+        "anniversaire": {
             "catGram": "adjectif",
-            "def": "Qui ne repose sur rien de sérieux, de solide"
+            "def": "Qui ramène le souvenir d'un événement survenu le même jour une ou plusieurs années auparavant."
+        },
+        "financier": {
+            "catGram": "nom",
+            "def": "Personne qui s'occupe de grandes affaires d'argent"
+        },
+        "inerte": {
+            "catGram": "adjectif",
+            "def": "Qui est sans mouvement ni activité propres."
         }
     }
 }
