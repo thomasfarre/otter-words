@@ -1,20 +1,20 @@
 {
     "words": {
-        "gagnant": {
-            "catGram": "adjectif",
-            "def": "Qui fait gagner qqn."
+        "volontiers": {
+            "catGram": "adverbe",
+            "def": "De bon gré, avec plaisir"
         },
-        "océan": {
-            "catGram": "nom masculin",
-            "def": "Immense étendue d'eau salée couvrant près des trois quarts de la surface terrestre."
-        },
-        "bornage": {
-            "catGram": "nom masculin",
-            "def": "Action de planter des bornes pour délimiter des propriétés foncières."
-        },
-        "intoxiquer": {
+        "approfondir": {
             "catGram": "verbe",
-            "def": "Affecter les fonctions organiques par l'absorption de substances toxiques, de poison."
+            "def": "Creuser pour rendre plus profond."
+        },
+        "leitmotiv": {
+            "catGram": "nom masculin",
+            "def": "Motif, thème destiné à caractériser un personnage, une situation et qui revient périodiquement au cours d'une œuvre."
+        },
+        "brisant": {
+            "catGram": "nom masculin",
+            "def": "Écueil à fleur d'eau sur lequel la houle se brise."
         }
     }
 }
