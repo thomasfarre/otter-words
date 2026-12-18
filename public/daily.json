@@ -1,20 +1,20 @@
 {
     "words": {
-        "volontiers": {
-            "catGram": "adverbe",
-            "def": "De bon gré, avec plaisir"
+        "mandataire": {
+            "catGram": "nom épicène",
+            "def": "Personne chargée d’un mandat."
         },
-        "approfondir": {
-            "catGram": "verbe",
-            "def": "Creuser pour rendre plus profond."
+        "infantile": {
+            "catGram": "adjectif",
+            "def": "Relatif aux enfants en bas âge."
         },
-        "leitmotiv": {
-            "catGram": "nom masculin",
-            "def": "Motif, thème destiné à caractériser un personnage, une situation et qui revient périodiquement au cours d'une œuvre."
+        "signature": {
+            "catGram": "nom féminin",
+            "def": "Inscription de son nom, sous une forme particulière et reconnue, ou d'une marque spécifique, apposée par une personne sur un écrit afin d'en attester l'exactitude, d'en approuver le contenu et d'en assumer la responsabilité."
         },
-        "brisant": {
-            "catGram": "nom masculin",
-            "def": "Écueil à fleur d'eau sur lequel la houle se brise."
+        "décidé": {
+            "catGram": "adjectif",
+            "def": "Qui a été l'objet d'une décision."
         }
     }
 }
