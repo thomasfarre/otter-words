@@ -1,20 +1,20 @@
 {
     "words": {
-        "mandataire": {
-            "catGram": "nom épicène",
-            "def": "Personne chargée d’un mandat."
-        },
-        "infantile": {
-            "catGram": "adjectif",
-            "def": "Relatif aux enfants en bas âge."
-        },
-        "signature": {
+        "dépression": {
             "catGram": "nom féminin",
-            "def": "Inscription de son nom, sous une forme particulière et reconnue, ou d'une marque spécifique, apposée par une personne sur un écrit afin d'en attester l'exactitude, d'en approuver le contenu et d'en assumer la responsabilité."
+            "def": "Affaissement, creux, fosse."
         },
-        "décidé": {
+        "morphinomane": {
+            "catGram": "nom épicène",
+            "def": "Toxicomane qui fait usage de morphine."
+        },
+        "séduire": {
+            "catGram": "verbe",
+            "def": "Amener une femme à avoir des relations sexuelles en dehors du mariage."
+        },
+        "ignoré": {
             "catGram": "adjectif",
-            "def": "Qui a été l'objet d'une décision."
+            "def": "Qui est inconnu, méconnu."
         }
     }
 }
