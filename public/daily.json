@@ -1,20 +1,20 @@
 {
     "words": {
-        "dépression": {
-            "catGram": "nom féminin",
-            "def": "Affaissement, creux, fosse."
-        },
-        "morphinomane": {
-            "catGram": "nom épicène",
-            "def": "Toxicomane qui fait usage de morphine."
-        },
-        "séduire": {
-            "catGram": "verbe",
-            "def": "Amener une femme à avoir des relations sexuelles en dehors du mariage."
-        },
-        "ignoré": {
+        "portugaise": {
             "catGram": "adjectif",
-            "def": "Qui est inconnu, méconnu."
+            "def": "Du Portugal"
+        },
+        "surréaliste": {
+            "catGram": "adjectif",
+            "def": "Relatif au surréalisme."
+        },
+        "sabotage": {
+            "catGram": "nom masculin",
+            "def": "Action de saboter, de gâcher un travail, une tâche."
+        },
+        "absence": {
+            "catGram": "nom féminin",
+            "def": "Le fait d'être absent d'un lieu où l'on devrait être."
         }
     }
 }
