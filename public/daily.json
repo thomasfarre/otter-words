@@ -1,20 +1,20 @@
 {
     "words": {
-        "portugaise": {
+        "inopiné": {
             "catGram": "adjectif",
-            "def": "Du Portugal"
+            "def": "Qui survient sans être prévu ou attendu."
         },
-        "surréaliste": {
+        "dévaluer": {
+            "catGram": "verbe",
+            "def": "Diminuer la valeur légale de la monnaie d'un pays."
+        },
+        "authentique": {
             "catGram": "adjectif",
-            "def": "Relatif au surréalisme."
+            "def": "Qui provient sans conteste de l'auteur auquel on l'attribue"
         },
-        "sabotage": {
+        "hectare": {
             "catGram": "nom masculin",
-            "def": "Action de saboter, de gâcher un travail, une tâche."
-        },
-        "absence": {
-            "catGram": "nom féminin",
-            "def": "Le fait d'être absent d'un lieu où l'on devrait être."
+            "def": "Unité de superficie équivalant à 10 000 mètres carrés ou à 100 ares"
         }
     }
 }
