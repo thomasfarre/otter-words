@@ -1,20 +1,20 @@
 {
     "words": {
-        "inopiné": {
-            "catGram": "adjectif",
-            "def": "Qui survient sans être prévu ou attendu."
+        "commis": {
+            "catGram": "nom",
+            "def": "Personne qui est affectée à diverses tâches dans un bureau, une administration, une banque ou un établissement de commerce."
         },
-        "dévaluer": {
-            "catGram": "verbe",
-            "def": "Diminuer la valeur légale de la monnaie d'un pays."
+        "gélule": {
+            "catGram": "nom féminin",
+            "def": "Capsule gélatineuse formée de deux parties cylindriques emboîtées l’une dans l’autre."
         },
-        "authentique": {
-            "catGram": "adjectif",
-            "def": "Qui provient sans conteste de l'auteur auquel on l'attribue"
-        },
-        "hectare": {
+        "accident": {
             "catGram": "nom masculin",
-            "def": "Unité de superficie équivalant à 10 000 mètres carrés ou à 100 ares"
+            "def": "Événement fortuit, non prévu."
+        },
+        "polygame": {
+            "catGram": "adjectif",
+            "def": "Qui est uni légalement à plusieurs personnes à la fois"
         }
     }
 }
