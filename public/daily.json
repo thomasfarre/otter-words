@@ -1,20 +1,20 @@
 {
     "words": {
-        "commis": {
-            "catGram": "nom",
-            "def": "Personne qui est affectée à diverses tâches dans un bureau, une administration, une banque ou un établissement de commerce."
+        "risquer": {
+            "catGram": "verbe",
+            "def": "S'exposer ou être exposé à qqch. qui constitue un risque"
         },
-        "gélule": {
-            "catGram": "nom féminin",
-            "def": "Capsule gélatineuse formée de deux parties cylindriques emboîtées l’une dans l’autre."
+        "égoutter": {
+            "catGram": "verbe",
+            "def": "Faire écouler goutte à goutte le liquide de."
         },
-        "accident": {
-            "catGram": "nom masculin",
-            "def": "Événement fortuit, non prévu."
+        "personnellement": {
+            "catGram": "adverbe",
+            "def": "D'une manière personnelle."
         },
-        "polygame": {
+        "vagabond": {
             "catGram": "adjectif",
-            "def": "Qui est uni légalement à plusieurs personnes à la fois"
+            "def": "Qui a l'habitude de vivre en nomade."
         }
     }
 }
