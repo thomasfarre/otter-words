@@ -1,20 +1,20 @@
 {
     "words": {
-        "risquer": {
+        "interpréter": {
             "catGram": "verbe",
-            "def": "S'exposer ou être exposé à qqch. qui constitue un risque"
+            "def": "Traduire oralement les paroles d'un orateur ou le dialogue de deux ou plusieurs personnes."
         },
-        "égoutter": {
-            "catGram": "verbe",
-            "def": "Faire écouler goutte à goutte le liquide de."
-        },
-        "personnellement": {
+        "effectivement": {
             "catGram": "adverbe",
-            "def": "D'une manière personnelle."
+            "def": "D'une manière effective, qui existe réellement."
         },
-        "vagabond": {
+        "indécence": {
+            "catGram": "nom féminin",
+            "def": "Caractère de ce qui est indécent, contraire aux règles de la bienséance."
+        },
+        "suffisant": {
             "catGram": "adjectif",
-            "def": "Qui a l'habitude de vivre en nomade."
+            "def": "Qui suffit"
         }
     }
 }
