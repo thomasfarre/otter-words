@@ -1,20 +1,20 @@
 {
     "words": {
-        "célébration": {
+        "solidité": {
             "catGram": "nom féminin",
-            "def": "Action de célébrer une cérémonie, une fête."
+            "def": "Qualité de ce qui est solide, résistant."
         },
-        "oscillation": {
+        "touffeur": {
             "catGram": "nom féminin",
-            "def": "Mouvement d'un corps qui oscille."
+            "def": "Atmosphère lourde, chaude et étouffante."
         },
-        "jurisconsulte": {
-            "catGram": "nom masculin",
-            "def": "Personne qui offre des consultations juridiques."
+        "compétent": {
+            "catGram": "adjectif",
+            "def": "Qui a la compétence requise pour effectuer certains actes."
         },
-        "transir": {
-            "catGram": "verbe",
-            "def": "Saisir, glacer (en parlant d'une sensation de froid)."
+        "volée": {
+            "catGram": "nom féminin",
+            "def": "Mouvement qui permet à un oiseau ou à un insecte de s'élever dans l'air et de s'y mouvoir grâce à des ailes."
         }
     }
 }
