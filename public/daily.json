@@ -1,20 +1,20 @@
 {
     "words": {
-        "solidité": {
-            "catGram": "nom féminin",
-            "def": "Qualité de ce qui est solide, résistant."
+        "réquisitoire": {
+            "catGram": "nom masculin",
+            "def": "Développement oral par lequel le ministère public expose ses arguments aux magistrats de la juridiction."
         },
-        "touffeur": {
-            "catGram": "nom féminin",
-            "def": "Atmosphère lourde, chaude et étouffante."
+        "ras-le-bol": {
+            "catGram": "nom masculin",
+            "def": "Fait d'être excédé, fatigué de qqn ou de qqch."
         },
-        "compétent": {
-            "catGram": "adjectif",
-            "def": "Qui a la compétence requise pour effectuer certains actes."
+        "écheveau": {
+            "catGram": "nom masculin",
+            "def": "Assemblage de fils repliés plusieurs fois et attachés pour qu'ils ne se mêlent pas."
         },
-        "volée": {
-            "catGram": "nom féminin",
-            "def": "Mouvement qui permet à un oiseau ou à un insecte de s'élever dans l'air et de s'y mouvoir grâce à des ailes."
+        "semer": {
+            "catGram": "verbe",
+            "def": "Répandre des graines sur la surface d'une terre préparée afin qu'elles y germent et y poussent."
         }
     }
 }
