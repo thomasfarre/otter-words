@@ -1,20 +1,20 @@
 {
     "words": {
-        "réquisitoire": {
-            "catGram": "nom masculin",
-            "def": "Développement oral par lequel le ministère public expose ses arguments aux magistrats de la juridiction."
+        "malavisé": {
+            "catGram": "adjectif",
+            "def": "Qui agit inconsidérément"
         },
-        "ras-le-bol": {
-            "catGram": "nom masculin",
-            "def": "Fait d'être excédé, fatigué de qqn ou de qqch."
+        "inlassablement": {
+            "catGram": "adverbe",
+            "def": "De manière inlassable."
         },
-        "écheveau": {
-            "catGram": "nom masculin",
-            "def": "Assemblage de fils repliés plusieurs fois et attachés pour qu'ils ne se mêlent pas."
+        "grossier": {
+            "catGram": "adjectif",
+            "def": "Qui est constitué d'une matière médiocre ou dont la fabrication est rudimentaire."
         },
-        "semer": {
-            "catGram": "verbe",
-            "def": "Répandre des graines sur la surface d'une terre préparée afin qu'elles y germent et y poussent."
+        "expressément": {
+            "catGram": "adverbe",
+            "def": "De façon précise, formelle"
         }
     }
 }
