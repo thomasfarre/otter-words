@@ -1,20 +1,20 @@
 {
     "words": {
-        "malavisé": {
-            "catGram": "adjectif",
-            "def": "Qui agit inconsidérément"
+        "proférer": {
+            "catGram": "verbe",
+            "def": "Dire, prononcer à voix haute, souvent avec force, véhémence ou violence."
         },
-        "inlassablement": {
+        "malédiction": {
+            "catGram": "nom féminin",
+            "def": "Action de maudire"
+        },
+        "délibérément": {
             "catGram": "adverbe",
-            "def": "De manière inlassable."
+            "def": "Après avoir réfléchi"
         },
-        "grossier": {
-            "catGram": "adjectif",
-            "def": "Qui est constitué d'une matière médiocre ou dont la fabrication est rudimentaire."
-        },
-        "expressément": {
-            "catGram": "adverbe",
-            "def": "De façon précise, formelle"
+        "porte-billets": {
+            "catGram": "nom masculin",
+            "def": "Petit portefeuille dans lequel on range des billets de banque."
         }
     }
 }
