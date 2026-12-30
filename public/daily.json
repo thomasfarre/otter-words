@@ -1,20 +1,20 @@
 {
     "words": {
-        "proférer": {
-            "catGram": "verbe",
-            "def": "Dire, prononcer à voix haute, souvent avec force, véhémence ou violence."
-        },
-        "malédiction": {
+        "productivité": {
             "catGram": "nom féminin",
-            "def": "Action de maudire"
+            "def": "Faculté de produire, caractère productif d'une chose."
         },
-        "délibérément": {
-            "catGram": "adverbe",
-            "def": "Après avoir réfléchi"
-        },
-        "porte-billets": {
+        "volet": {
             "catGram": "nom masculin",
-            "def": "Petit portefeuille dans lequel on range des billets de banque."
+            "def": "Panneau intérieur ou extérieur qui protège une baie des intempéries et empêche la lumière de passer."
+        },
+        "détruire": {
+            "catGram": "verbe",
+            "def": "Mettre à bas, démolir (une construction)."
+        },
+        "empierrement": {
+            "catGram": "nom masculin",
+            "def": "Action d'empierrer (une voie, un fossé, etc.)"
         }
     }
 }
