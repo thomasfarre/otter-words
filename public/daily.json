@@ -1,20 +1,20 @@
 {
     "words": {
-        "productivité": {
-            "catGram": "nom féminin",
-            "def": "Faculté de produire, caractère productif d'une chose."
-        },
-        "volet": {
+        "groupement": {
             "catGram": "nom masculin",
-            "def": "Panneau intérieur ou extérieur qui protège une baie des intempéries et empêche la lumière de passer."
+            "def": "Action de (se) grouper, fait d'être groupé."
         },
-        "détruire": {
+        "infléchir": {
             "catGram": "verbe",
-            "def": "Mettre à bas, démolir (une construction)."
+            "def": "Modifier l'état ou la direction d'une chose en inclinant, en courbant."
         },
-        "empierrement": {
+        "troupier": {
             "catGram": "nom masculin",
-            "def": "Action d'empierrer (une voie, un fossé, etc.)"
+            "def": "Simple soldat"
+        },
+        "parure": {
+            "catGram": "nom féminin",
+            "def": "Action de parer qqn, de se parer"
         }
     }
 }
