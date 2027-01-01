@@ -1,20 +1,20 @@
 {
     "words": {
-        "groupement": {
+        "cynisme": {
             "catGram": "nom masculin",
-            "def": "Action de (se) grouper, fait d'être groupé."
+            "def": "Doctrine des philosophes cyniques."
         },
-        "infléchir": {
-            "catGram": "verbe",
-            "def": "Modifier l'état ou la direction d'une chose en inclinant, en courbant."
-        },
-        "troupier": {
-            "catGram": "nom masculin",
-            "def": "Simple soldat"
-        },
-        "parure": {
+        "absolution": {
             "catGram": "nom féminin",
-            "def": "Action de parer qqn, de se parer"
+            "def": "Pardon des péchés accordé par le confesseur lors du sacrement de pénitence."
+        },
+        "anatomique": {
+            "catGram": "adjectif",
+            "def": "Relatif à l'anatomie."
+        },
+        "visionnaire": {
+            "catGram": "adjectif",
+            "def": "Qui a, croit avoir des visions surnaturelles"
         }
     }
 }
