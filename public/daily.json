@@ -1,20 +1,20 @@
 {
     "words": {
-        "cynisme": {
+        "capturer": {
+            "catGram": "verbe",
+            "def": "S'emparer (d'un être vivant), plus particulièrement en temps de guerre, à la chasse ou à la pêche."
+        },
+        "choeur": {
             "catGram": "nom masculin",
-            "def": "Doctrine des philosophes cyniques."
+            "def": "Dans le théâtre antique grec ou inspiré du modèle grec, groupe d'acteurs, représentant un personnage collectif, qui chantent, dansent, déclament des vers ou commentent l'action."
         },
-        "absolution": {
+        "cacaoyer": {
+            "catGram": "nom masculin",
+            "def": "Petit arbre originaire des forêts d’Amérique tropicale, à feuilles allongées et persistantes, qui produit ses fleurs et ses fruits directement sur le tronc et les branches maîtresses, et que l’on cultive pour ses gros fruits ovales, souvent de couleur jaune ou orange, qui contiennent de nombreuses graines (fèves de cacao) dont on tire le cacao."
+        },
+        "blague": {
             "catGram": "nom féminin",
-            "def": "Pardon des péchés accordé par le confesseur lors du sacrement de pénitence."
-        },
-        "anatomique": {
-            "catGram": "adjectif",
-            "def": "Relatif à l'anatomie."
-        },
-        "visionnaire": {
-            "catGram": "adjectif",
-            "def": "Qui a, croit avoir des visions surnaturelles"
+            "def": "pochette dans laquelle les fumeurs mettent leur tabac."
         }
     }
 }
